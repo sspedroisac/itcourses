@@ -10,6 +10,7 @@ export default function Button({
   label,
   className,
   icon,
+  ariaLabel,
 }: ButtonProps) {
   let buttonClass =
     "cursor-pointer flex items-center justify-center gap-2 flex-row hover:opacity-85 rounded py-2 px-4 font-bold";
@@ -27,6 +28,7 @@ export default function Button({
       onClick={onClick}
       className={twMerge(buttonClass, className)}
       disabled={disabled}
+      aria-label={ariaLabel}
     >
       {icon}
       {label && <span>{label}</span>}

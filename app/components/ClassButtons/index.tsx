@@ -3,6 +3,7 @@
 // === Components ===
 import Button from "../Button";
 import { Edit } from "lucide-react";
+import DownloadClassButton from "../DownloadClassButton";
 import NextClassButton from "../NextClassButton";
 import PrevClassButton from "../PrevClassButton";
 
@@ -16,6 +17,7 @@ import { useTranslations } from "next-intl";
 const ClassButtons = ({
   slug,
   slugClass,
+  content,
   slugPrevClass,
   slugNextClass,
 }: ClassButtonsProps) => {
@@ -38,8 +40,17 @@ const ClassButtons = ({
           icon={<Edit size={16} />}
           type="text"
           className={buttonsClass}
+          ariaLabel={t("edit")}
           onClick={handleEdit}
         />
+
+        {content && slugClass && (
+          <DownloadClassButton
+            slug={slug}
+            slugClass={slugClass}
+            content={content}
+          />
+        )}
       </div>
 
       <div className="flex gap-2">

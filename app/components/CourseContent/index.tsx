@@ -29,6 +29,7 @@ export default async function CourseContent({
             <ClassButtons
               slug={slug}
               slugClass={slugClass}
+              content={courseClass.content}
               slugPrevClass={prevClassSlug}
               slugNextClass={nextClassSlug}
             />
@@ -42,6 +43,7 @@ export default async function CourseContent({
             <ClassButtons
               slug={slug}
               slugClass={slugClass}
+              content={courseClass.content}
               slugPrevClass={prevClassSlug}
               slugNextClass={nextClassSlug}
             />
