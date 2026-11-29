@@ -41,6 +41,8 @@
   "classButtons": {
     "edit": "Editar",
     "downloadClass": "Baixar PDF",
+    "completeClass": "Marcar como concluída",
+    "uncompleteClass": "Marcar como não concluída",
     "prevClass": "Aula Anterior",
     "nextClass": "Próxima Aula"
   },

@@ -1,5 +1,3 @@
-/* eslint-disable react-hooks/set-state-in-effect */
-
 "use client";
 
 // === Components ===
@@ -30,6 +28,7 @@ export default function CourseModulesCheckList({
   const handleCheckBoxChange = (classSlug: string) => {
     toogleProgress(slug, classSlug);
     setProgress(getProgress(slug));
+    window.dispatchEvent(new Event("progress-updated"));
   };
 
   const renderFilterSections = () => {
@@ -69,7 +68,16 @@ export default function CourseModulesCheckList({
   };
 
   useEffect(() => {
-    setProgress(getProgress(slug));
+    const sync = () => setProgress(getProgress(slug));
+
+    sync();
+    window.addEventListener("storage", sync);
+    window.addEventListener("progress-updated", sync);
+
+    return () => {
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("progress-updated", sync);
+    };
   }, [slug]);
 
   return (
