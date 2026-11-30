@@ -5,4 +5,5 @@ export type ButtonProps = {
   type?: "filled" | "outlined" | "text";
   className?: string;
   icon?: React.ReactNode;
+  ariaLabel?: string;
 };
