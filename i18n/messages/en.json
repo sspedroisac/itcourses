@@ -41,6 +41,8 @@
   "classButtons": {
     "edit": "Edit",
     "downloadClass": "Download PDF",
+    "completeClass": "Mark as complete",
+    "uncompleteClass": "Mark as incomplete",
     "prevClass": "Previous Class",
     "nextClass": "Next Class"
   },

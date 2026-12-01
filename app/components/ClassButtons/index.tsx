@@ -3,6 +3,7 @@
 // === Components ===
 import Button from "../Button";
 import { Edit } from "lucide-react";
+import CompleteClassButton from "../CompleteClassButton";
 import DownloadClassButton from "../DownloadClassButton";
 import NextClassButton from "../NextClassButton";
 import PrevClassButton from "../PrevClassButton";
@@ -36,6 +37,8 @@ const ClassButtons = ({
   return (
     <div className="flex flex-wrap items-center justify-between gap-4">
       <div className="flex gap-2">
+        {slugClass && <CompleteClassButton slug={slug} slugClass={slugClass} />}
+
         <Button
           icon={<Edit size={16} />}
           type="text"
