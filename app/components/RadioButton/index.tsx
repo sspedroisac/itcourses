@@ -18,10 +18,10 @@ export default function RadioButton({
 
   return (
     <button
-      className="flex items-center gap-4 cursor-pointer"
+      className="group flex cursor-pointer items-center gap-4 rounded-sm"
       onClick={handleChange}
     >
-      <div className="flex h-5 w-5 items-center justify-center rounded-full border border-border">
+      <div className="flex h-5 w-5 items-center justify-center rounded-full border border-border transition-colors group-hover:border-primary">
         {checked && <div className="w-3 h-3 bg-primary rounded-full" />}
       </div>
       <span className={className}>{label}</span>

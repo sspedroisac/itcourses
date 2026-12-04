@@ -28,10 +28,10 @@ export default function ThemeToggle() {
       onClick={toggleTheme}
       aria-label={label}
       title={label}
-      className="theme-toggle flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="theme-toggle group flex h-10 w-10 cursor-pointer items-center justify-center rounded-md border border-border bg-surface text-foreground transition-colors hover:border-muted-foreground hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
-      <Sun className="theme-toggle-light-icon" size={18} />
-      <Moon className="theme-toggle-dark-icon" size={18} />
+      <Sun className="theme-toggle-light-icon motion-safe:transition-transform motion-safe:group-hover:rotate-12" size={18} />
+      <Moon className="theme-toggle-dark-icon motion-safe:transition-transform motion-safe:group-hover:-rotate-12" size={18} />
     </button>
   );
 }

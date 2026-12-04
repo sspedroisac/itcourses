@@ -29,32 +29,25 @@ export default async function ExplorePage({
         </div>
       }
     >
-      <div>
-        <SectionWrapper classNameInner="pt-12">
-          <div className="flex justify-end flex-col-reverse md:flex-row gap-12 min-h-[76vh]">
-            <div className="w-full md:w-3/4">
-              <div>
-                <h2 className="font-bold text-olive-900 text-2xl">
-                  {t("title")}
-                </h2>
-                <p className="mt-2 text-muted-foreground">{t("description")}</p>
-              </div>
+      <main>
+        <SectionWrapper classNameInner="min-h-[76vh]">
+          <header className="mb-8 border-b border-border pb-8 sm:mb-10">
+            <h1 className="text-balance text-4xl font-semibold tracking-tight sm:text-5xl">
+              {t("title")}
+            </h1>
+            <p className="mt-3 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
+              {t("description")}
+            </p>
+          </header>
 
-              <div className="w-full mt-6 md:hidden">
-                <CoursesFilter />
-              </div>
-
-              <div className="mt-6">
-                <SearchCourses courses={courses} />
-              </div>
-            </div>
-
-            <div className="hidden w-1/4 border-l border-border pl-8 md:block">
+          <div className="grid items-start gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-8">
+            <aside>
               <CoursesFilter />
-            </div>
+            </aside>
+            <SearchCourses courses={courses} />
           </div>
         </SectionWrapper>
-      </div>
+      </main>
     </Suspense>
   );
 }

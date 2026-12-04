@@ -24,11 +24,11 @@ export default function Collapse({
   };
 
   return (
-    <div className={twMerge("rounded border border-border bg-surface p-4", className)}>
+    <div className={twMerge("rounded-xl border border-border bg-surface p-4", className)}>
       <div className="flex items-center justify-between">
         <Button
           label={title}
-          icon={<ChevronDown />}
+          icon={<ChevronDown size={18} className={twMerge("shrink-0 transition-transform", isOpen && "rotate-180")} />}
           type="text"
           className={twMerge(
             "flex w-full flex-row-reverse justify-between p-0 text-left text-muted-foreground hover:text-foreground",

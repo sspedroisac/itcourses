@@ -1,12 +1,28 @@
 {
   "Header": {
-    "cta": "Explore Courses",
+    "catalog": "Courses",
+    "navigation": "Main navigation",
     "themeToggle": "Toggle light or dark theme"
+  },
+  "Footer": {
+    "description": "Technology courses organized into modules and lessons so you can learn at your own pace.",
+    "navigation": "Explore",
+    "courses": "Course catalog",
+    "faq": "Frequently asked questions",
+    "project": "Project",
+    "license": "Open source · MIT license"
   },
   "bannerHero": {
     "title": "Learn, Build, and Grow with IT Courses",
     "description": "Unlock your potential with comprehensive IT courses. From beginner to advanced levels, gain the skills you need to succeed in the ever-evolving tech industry.",
-    "cta": "Explore Courses"
+    "cta": "Explore Courses",
+    "preview": {
+      "label": "Lessons",
+      "title": "Software engineering",
+      "scrum": "Scrum",
+      "xp": "Extreme Programming (XP)",
+      "testing": "Testing levels"
+    }
   },
   "howWorks": {
     "title": "How It Works",
@@ -21,6 +37,49 @@
         "title": "Learn at Your Own Pace",
         "description": "Access course materials, video lectures, and hands-on exercises to learn at a pace that suits you best."
       }
+    }
+  },
+  "homeTopics": {
+    "title": "What you can learn",
+    "cta": "View all courses",
+    "databases": {
+      "title": "Databases",
+      "description": "Learn to model data and understand how a database organizes and retrieves information."
+    },
+    "softwareEngineering": {
+      "title": "Software engineering",
+      "description": "Compare Scrum, Kanban, and Extreme Programming to see how teams organize software development."
+    },
+    "informationSecurity": {
+      "title": "Information security",
+      "description": "Learn the principles of protecting information and why controlling access to data matters."
+    }
+  },
+  "homeFaq": {
+    "title": "Frequently asked questions",
+    "start": {
+      "question": "Do I need an account to study?",
+      "answer": "You can open the catalog and start reading lessons without signing up."
+    },
+    "progress": {
+      "question": "Where is my progress saved?",
+      "answer": "Completed lessons are saved in the browser you used to study."
+    },
+    "offline": {
+      "question": "Can I read a lesson offline?",
+      "answer": "Use Download PDF on the lesson page to save a copy and read it offline."
+    },
+    "lessonOrder": {
+      "question": "Do I need to take the lessons in order?",
+      "answer": "You can open any lesson from the course outline. If the topic is new to you, start with the first module and follow the suggested order."
+    },
+    "languages": {
+      "question": "Which languages can I study in?",
+      "answer": "The site is available in Brazilian Portuguese and English. Use the language selector in the header to switch between them."
+    },
+    "corrections": {
+      "question": "How can I suggest a correction to a lesson?",
+      "answer": "Use Edit on the lesson page to open its source file on GitHub. You can propose a correction there."
     }
   },
   "coursesPage": {
@@ -47,6 +106,8 @@
     "nextClass": "Next Class"
   },
   "dictionary": {
-    "modules": "Modules"
+    "modules": "Modules",
+    "showLessonIndex": "View index",
+    "hideLessonIndex": "Hide index"
   }
 }

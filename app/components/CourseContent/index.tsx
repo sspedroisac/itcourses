@@ -22,33 +22,29 @@ export default async function CourseContent({
   const prevClassSlug = await getPrevClassSlug(slug, slugClass, locale);
 
   return (
-    <div className="rounded border-b border-r border-border bg-surface pr-1 pb-1 shadow-2xs">
-      <div className="rounded border-b border-r border-border pr-1 pb-1">
-        <div className="rounded border border-border p-4">
-          <div className="mb-8 border-b border-border pb-8">
-            <ClassButtons
-              slug={slug}
-              slugClass={slugClass}
-              content={courseClass.content}
-              slugPrevClass={prevClassSlug}
-              slugNextClass={nextClassSlug}
-            />
-          </div>
-          <article className="prose max-w-none">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>
-              {courseClass.content}
-            </ReactMarkdown>
-          </article>
-          <div className="mt-8 border-t border-border pt-8">
-            <ClassButtons
-              slug={slug}
-              slugClass={slugClass}
-              content={courseClass.content}
-              slugPrevClass={prevClassSlug}
-              slugNextClass={nextClassSlug}
-            />
-          </div>
-        </div>
+    <div className="overflow-hidden rounded-xl border border-border bg-surface">
+      <div className="border-b border-border bg-surface-muted px-4 py-3 sm:px-6">
+        <ClassButtons
+          slug={slug}
+          slugClass={slugClass}
+          content={courseClass.content}
+          slugPrevClass={prevClassSlug}
+          slugNextClass={nextClassSlug}
+        />
+      </div>
+      <article className="prose mx-auto max-w-[76ch] px-5 py-8 prose-headings:tracking-tight prose-h1:font-semibold prose-pre:border prose-pre:border-border sm:px-8 sm:py-10">
+        <ReactMarkdown remarkPlugins={[remarkGfm]}>
+          {courseClass.content}
+        </ReactMarkdown>
+      </article>
+      <div className="border-t border-border bg-surface-muted px-4 py-3 sm:px-6">
+        <ClassButtons
+          slug={slug}
+          slugClass={slugClass}
+          content={courseClass.content}
+          slugPrevClass={prevClassSlug}
+          slugNextClass={nextClassSlug}
+        />
       </div>
     </div>
   );

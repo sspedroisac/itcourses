@@ -9,9 +9,9 @@ export default function SectionWrapper({
   classNameInner,
 }: SectionWrapperProps) {
   return (
-    <div className={twMerge("w-full px-site-px", className)}>
+    <div className={twMerge("w-full", className)}>
       <div
-        className={twMerge("w-full max-w-site-w mx-auto py-20", classNameInner)}
+        className={twMerge("mx-auto w-full max-w-site-w border-x border-border px-6 py-12 sm:px-12 lg:px-16 lg:py-16", classNameInner)}
       >
         {children}
       </div>

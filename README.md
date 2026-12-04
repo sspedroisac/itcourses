@@ -1,31 +1,52 @@
-# 🚀 IT Courses - A Platform for IT Learning
+# IT Courses
 
-![IT Courses](./docs/banner.png)
+![IT Courses — Open-source technology courses with a preview of software engineering lessons](docs/readme-cover.svg)
 
-**IT Courses** is an open-source platform for learning Information Technology through structured, concise, and practical courses.
+Open-source courses for learning information technology at your own pace. Each course is organized into modules and lessons you can read in the browser or download as PDFs.
 
-The project is designed to make technical learning more organized and accessible, allowing users to explore courses divided into modules and lessons while keeping track of their progress.
+[Browse courses in English](https://itcourses.pedroisac.dev/en/courses) · [Ver cursos em português](https://itcourses.pedroisac.dev/pt-BR/cursos)
 
-**[🌐 Visit IT Courses](https://itcourses.pedroisac.dev/)**
+## Study on IT Courses
 
-## ✨ Features
+- Search the catalog and save courses as favorites.
+- Mark lessons as complete and navigate through the course index. On smaller screens, open the index when you need it.
+- Switch between light and dark themes. Progress, favorites, and theme preference are stored in the browser.
 
-* 📚 Courses organized into modules and lessons
-* ✅ Lesson completion tracking
-* ⭐ Favorite courses
-* 💾 Progress and preferences stored locally in the browser
-* 🌎 Multilingual support (English and Portuguese - Brazil)
-* 📱 Responsive interface
-* 🚀 Static-friendly architecture
+## Run locally
 
-## 🛠️ Tech Stack
+### With Docker Compose
 
-![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js) 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) 
+From the repository root, run:
 
-## 📄 License
+```bash
+docker compose up
+```
 
-This project is licensed under the **MIT License**.
+Open [localhost:3000](http://localhost:3000) once Next.js reports that it is ready. The service installs dependencies at startup and uses the local source directory for live updates.
 
-See the [LICENSE](LICENSE) file for more information.
+### With Node.js
+
+Use Node.js 22 and Yarn Classic, as in the production Dockerfile.
+
+```bash
+yarn install --frozen-lockfile
+yarn dev
+```
+
+Open [localhost:3000](http://localhost:3000). Run `yarn lint` to check the code or `yarn build` to create a production build.
+
+## Edit a course
+
+Courses live under [content](content), organized by language. Each course directory contains a `course.json` that defines the modules and lesson order, plus an `index.md` and the individual Markdown lessons.
+
+- To correct a lesson, edit its Markdown file. The **Edit** action on a lesson page opens the corresponding file on GitHub.
+- To add a lesson, create a Markdown file and reference its filename without `.md` as the lesson slug in the relevant module in `course.json`.
+- Interface translations live in [i18n/messages](i18n/messages).
+
+## Tech stack
+
+Next.js, React, TypeScript, Tailwind CSS, and next-intl.
+
+## License
+
+IT Courses is available under the [MIT License](LICENSE).

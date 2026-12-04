@@ -41,7 +41,8 @@ export default function SearchCourses({ courses }: SearchCoursesProps) {
     setSearchQuery(event.target.value);
   };
 
-  const handleSearchSubmit = () => {
+  const handleSearchSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
     const params = new URLSearchParams(searchParams);
     params.set("query", searchQuery);
     router.replace({
@@ -84,24 +85,28 @@ export default function SearchCourses({ courses }: SearchCoursesProps) {
 
   return (
     <div>
-      <div className="flex items-center relative gap-4 flex-col md:flex-row">
-        <span className="absolute left-3 top-[22] -translate-y-1/2 transform text-muted-foreground md:top-1/2">
-          <Search />
+      <form
+        onSubmit={handleSearchSubmit}
+        role="search"
+        className="relative flex flex-col gap-3 sm:flex-row"
+      >
+        <span className="absolute pointer-events-none left-3 top-3.5 text-muted-foreground">
+          <Search size={20} aria-hidden="true" />
         </span>
         <input
           onChange={handleSearch}
           value={searchQuery}
-          type="text"
+          type="search"
+          aria-label={t("searchPlaceholder")}
           placeholder={t("searchPlaceholder")}
-          className="w-full rounded border border-border bg-surface py-2 pl-14 pr-4 text-foreground placeholder:text-muted-foreground"
+          className="h-12 w-full rounded-lg border border-border bg-surface pl-10 pr-4 text-foreground placeholder:text-muted-foreground transition-colors hover:border-muted-foreground/60 focus:border-muted-foreground"
         />
         <Button
           label={t("searchButton")}
-          onClick={handleSearchSubmit}
-          className="w-full md:w-fit"
+          className="h-12 w-full rounded-full px-6 sm:w-fit"
         />
-      </div>
-      <div className="flex flex-col gap-6 mt-6">{renderCourses()}</div>
+      </form>
+      <div className="mt-6 grid gap-4 xl:grid-cols-1">{renderCourses()}</div>
     </div>
   );
 }

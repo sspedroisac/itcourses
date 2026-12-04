@@ -2,6 +2,7 @@
 
 // === Components ===
 import Button from "../Button";
+import { classActionClassName } from "./styles";
 import { Edit } from "lucide-react";
 import CompleteClassButton from "../CompleteClassButton";
 import DownloadClassButton from "../DownloadClassButton";
@@ -24,8 +25,6 @@ const ClassButtons = ({
 }: ClassButtonsProps) => {
   const currentLocale = useLocale();
   const t = useTranslations("classButtons");
-  const buttonsClass =
-    "items-center justify-center rounded border border-border text-gray.300 text-sm hover:bg-gray.100 hover:text-gray.700";
 
   const handleEdit = () => {
     window.open(
@@ -40,9 +39,14 @@ const ClassButtons = ({
         {slugClass && <CompleteClassButton slug={slug} slugClass={slugClass} />}
 
         <Button
-          icon={<Edit size={16} />}
+          icon={
+            <Edit
+              size={16}
+              aria-hidden="true"
+            />
+          }
           type="text"
-          className={buttonsClass}
+          className={classActionClassName}
           ariaLabel={t("edit")}
           onClick={handleEdit}
         />

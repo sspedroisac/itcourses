@@ -27,7 +27,7 @@ export default async function HowWorks({ locale }: { locale: string }) {
       icon: <BookOpen size={24} />,
       description: t("steps.step2.description"),
       iconWrapperClassName: "bg-surface-muted text-primary",
-      stepWrapperClassName: "bg-button text-white",
+      stepWrapperClassName: "bg-button text-on-button",
     },
   ];
 

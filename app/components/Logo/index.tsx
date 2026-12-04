@@ -9,10 +9,10 @@ import { LogoProps } from "./types";
 export default function Logo({ iconClassName, titleClassName }: LogoProps) {
   return (
     <div className="flex items-center gap-2">
-      <MapIcon className={twMerge(`text-primary`, iconClassName)} size={32} />
-      <h1 className={twMerge(`text-xl font-bold`, titleClassName)}>
+      <MapIcon className={twMerge(`text-primary`, iconClassName)} size={32} aria-hidden="true" />
+      <span className={twMerge(`text-xl font-bold`, titleClassName)}>
         IT Courses
-      </h1>
+      </span>
     </div>
   );
 }

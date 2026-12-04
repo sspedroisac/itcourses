@@ -1,12 +1,28 @@
 {
   "Header": {
-    "cta": "Explorar Cursos",
+    "catalog": "Cursos",
+    "navigation": "Navegação principal",
     "themeToggle": "Alternar tema claro ou escuro"
+  },
+  "Footer": {
+    "description": "Cursos de tecnologia organizados em módulos e aulas para você estudar no seu ritmo.",
+    "navigation": "Explore",
+    "courses": "Catálogo de cursos",
+    "faq": "Perguntas frequentes",
+    "project": "Projeto",
+    "license": "Código aberto · Licença MIT"
   },
   "bannerHero": {
     "title": "Aprenda, Construa e Cresça com IT Courses",
     "description": "Desbloqueie seu potencial com cursos abrangentes de TI. Do nível iniciante ao avançado, adquira as habilidades necessárias para ter sucesso na indústria de tecnologia em constante evolução.",
-    "cta": "Explorar Cursos"
+    "cta": "Explorar Cursos",
+    "preview": {
+      "label": "Aulas",
+      "title": "Engenharia de software",
+      "scrum": "Scrum",
+      "xp": "Extreme Programming (XP)",
+      "testing": "Níveis de testes"
+    }
   },
   "howWorks": {
     "title": "Como Funciona",
@@ -21,6 +37,49 @@
         "title": "Aprenda no Seu Próprio Ritmo",
         "description": "Acesse materiais do curso, videoaulas e exercícios práticos para aprender no ritmo que melhor se adapta a você."
       }
+    }
+  },
+  "homeTopics": {
+    "title": "O que você pode aprender",
+    "cta": "Ver todos os cursos",
+    "databases": {
+      "title": "Banco de dados",
+      "description": "Aprenda a modelar dados e entenda como um banco de dados organiza e recupera informações."
+    },
+    "softwareEngineering": {
+      "title": "Engenharia de software",
+      "description": "Compare Scrum, Kanban e Extreme Programming para entender como equipes organizam o desenvolvimento de software."
+    },
+    "informationSecurity": {
+      "title": "Segurança da informação",
+      "description": "Conheça os princípios de proteção da informação e entenda por que controlar o acesso aos dados é importante."
+    }
+  },
+  "homeFaq": {
+    "title": "Perguntas frequentes",
+    "start": {
+      "question": "Preciso criar uma conta para estudar?",
+      "answer": "Você pode abrir o catálogo e começar a ler as aulas sem cadastro."
+    },
+    "progress": {
+      "question": "Onde fica salvo meu progresso?",
+      "answer": "As aulas concluídas ficam salvas no navegador que você usou para estudar."
+    },
+    "offline": {
+      "question": "Posso consultar uma aula sem internet?",
+      "answer": "Use a opção Baixar PDF na página da aula para guardar uma cópia e ler offline."
+    },
+    "lessonOrder": {
+      "question": "Preciso seguir a ordem das aulas?",
+      "answer": "Você pode abrir qualquer aula pelo índice do curso. Se o assunto for novo para você, comece pelo primeiro módulo e siga a ordem sugerida."
+    },
+    "languages": {
+      "question": "Em quais idiomas posso estudar?",
+      "answer": "O site está disponível em português do Brasil e inglês. Use o seletor de idioma no cabeçalho para alternar entre eles."
+    },
+    "corrections": {
+      "question": "Como posso sugerir uma correção em uma aula?",
+      "answer": "Use a opção Editar na página da aula para abrir o arquivo correspondente no GitHub. Lá você pode propor uma correção."
     }
   },
   "coursesPage": {
@@ -47,6 +106,8 @@
     "nextClass": "Próxima Aula"
   },
   "dictionary": {
-    "modules": "Módulos"
+    "modules": "Módulos",
+    "showLessonIndex": "Ver índice",
+    "hideLessonIndex": "Ocultar índice"
   }
 }

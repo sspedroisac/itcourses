@@ -1,7 +1,7 @@
 "use client";
 
 // === Components ===
-import Button from "../Button";
+import { classActionClassName } from "../ClassButtons/styles";
 import { Link } from "@/i18n/navigation";
 import { ArrowLeft } from "lucide-react";
 
@@ -18,9 +18,6 @@ export default function PrevClassButton({
 
   if (!prevClassSlug) return null;
 
-  const buttonsClass =
-    "items-center justify-center rounded border border-border text-gray.300 text-sm hover:bg-gray.100 hover:text-gray.700";
-
   return (
     <Link
       href={{
@@ -28,12 +25,12 @@ export default function PrevClassButton({
         params: { slug, class: prevClassSlug },
       }}
       aria-label={t("prevClass")}
-      className="inline-flex"
+      title={t("prevClass")}
+      className={classActionClassName}
     >
-      <Button
-        icon={<ArrowLeft size={16} />}
-        type="outlined"
-        className={buttonsClass}
+      <ArrowLeft
+        size={16}
+        aria-hidden="true"
       />
     </Link>
   );

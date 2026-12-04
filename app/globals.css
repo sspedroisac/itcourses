@@ -2,28 +2,32 @@
 
 :root {
   color-scheme: light;
-  --background: #fefefe;
-  --foreground: #171717;
+  --background: #ffffff;
+  --foreground: #111111;
   --surface: #ffffff;
-  --surface-muted: #f4f4f5;
-  --border: #e4e4e7;
-  --muted-foreground: #71717a;
-  --primary: #1d4ed8;
-  --button: #1d4ed8;
+  --surface-muted: #f5f5f5;
+  --border: #dedede;
+  --muted-foreground: #575757;
+  --primary: #111111;
+  --button: #111111;
+  --on-button: #ffffff;
+  --button-hover: #333333;
   --site-width: 1280px;
   --site-horizontal-padding: 16px;
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --background: #111318;
-  --foreground: #f4f4f5;
-  --surface: #1b1e25;
-  --surface-muted: #242832;
-  --border: #3a3f4b;
-  --muted-foreground: #a1a1aa;
-  --primary: #4671e9;
-  --button: #1d4ed8;
+  --background: #080808;
+  --foreground: #f5f5f5;
+  --surface: #121212;
+  --surface-muted: #1e1e1e;
+  --border: #363636;
+  --muted-foreground: #ababab;
+  --primary: #ffffff;
+  --button: #ffffff;
+  --on-button: #111111;
+  --button-hover: #dddddd;
 }
 
 @plugin "@tailwindcss/typography";
@@ -37,6 +41,8 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-primary: var(--primary);
   --color-button: var(--button);
+  --color-on-button: var(--on-button);
+  --color-button-hover: var(--button-hover);
   --color-olive: var(--foreground);
   --color-olive-200: var(--border);
   --color-olive-900: var(--foreground);
@@ -46,7 +52,7 @@
   --spacing-site-px: var(--site-horizontal-padding);
 }
 
-[data-theme="dark"] .prose {
+.prose {
   --tw-prose-body: var(--foreground);
   --tw-prose-headings: var(--foreground);
   --tw-prose-lead: var(--muted-foreground);
@@ -68,7 +74,22 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, sans-serif;
+}
+
+.home-hero-grid {
+  --grid-line: color-mix(in srgb, var(--foreground) 8%, transparent);
+  background-image:
+    radial-gradient(ellipse at 50% 38%, var(--background) 18%, transparent 74%),
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  background-position: center top;
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 ::selection {

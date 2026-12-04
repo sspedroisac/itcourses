@@ -21,18 +21,18 @@ export default async function CourseLayout({
   const course = await getCourse(slug, locale);
 
   return (
-    <SectionWrapper classNameInner="pt-12">
-      <div className="flex gap-6 lg:gap-12 min-h-[75vh] flex-col-reverse lg:flex-row justify-end">
-        <div className="w-full lg:w-3/4">{children}</div>
-
-        <div className="w-full lg:w-1/4">
+    <SectionWrapper classNameInner="min-h-[75vh]">
+      <div className="grid items-start gap-6 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-8">
+        <aside className="min-w-0">
           <CourseModulesCheckList
             modules={course.modules}
             slug={slug}
             totalClassesCount={course.totalClassesCount}
             title={course.title}
           />
-        </div>
+        </aside>
+
+        <main className="min-w-0">{children}</main>
       </div>
     </SectionWrapper>
   );

@@ -6,7 +6,7 @@ import { twMerge } from "tailwind-merge";
 export default function ProgressBar({
   progress,
   showPercentage = true,
-  color = "bg-blue-500",
+  color = "bg-primary",
   precision = 0,
 }: ProgressBarProps) {
   return (

@@ -1,7 +1,7 @@
 "use client";
 
 // === Components ===
-import Button from "../Button";
+import { classActionClassName } from "../ClassButtons/styles";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 
@@ -18,9 +18,6 @@ export default function NextClassButton({
 
   if (!nextClassSlug) return null;
 
-  const buttonsClass =
-    "items-center justify-center rounded border border-border text-gray.300 text-sm hover:bg-gray.100 hover:text-gray.700";
-
   return (
     <Link
       href={{
@@ -28,12 +25,12 @@ export default function NextClassButton({
         params: { slug, class: nextClassSlug },
       }}
       aria-label={t("nextClass")}
-      className="inline-flex"
+      title={t("nextClass")}
+      className={classActionClassName}
     >
-      <Button
-        icon={<ArrowRight size={16} />}
-        type="outlined"
-        className={buttonsClass}
+      <ArrowRight
+        size={16}
+        aria-hidden="true"
       />
     </Link>
   );

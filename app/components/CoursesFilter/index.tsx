@@ -91,7 +91,7 @@ export default function CoursesFilter({ className }: CoursesFilterProps) {
 
   return (
     <div className={twMerge("", className)}>
-      <Collapse title={t("filters")} className="mb-6" defaultOpen={true}>
+      <Collapse title={t("filters")} defaultOpen={true}>
         {renderFilterSections()}
       </Collapse>
     </div>

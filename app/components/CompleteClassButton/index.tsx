@@ -8,7 +8,7 @@ import { useEffect, useState } from "react";
 import { twMerge } from "tailwind-merge";
 import { getProgress, toogleProgress } from "../../lib/progress";
 import { useTranslations } from "next-intl";
-import Button from "../Button";
+import { classActionClassName } from "../ClassButtons/styles";
 import { CompleteClassButtonProps } from "./types";
 
 // === Component ===
@@ -18,9 +18,6 @@ export default function CompleteClassButton({
 }: CompleteClassButtonProps) {
   const [completed, setCompleted] = useState(false);
   const t = useTranslations("classButtons");
-
-  const buttonsClass =
-    "items-center justify-center rounded border border-border text-gray.300 text-sm hover:bg-gray.100 hover:text-gray.700";
 
   useEffect(() => {
     const sync = () => {
@@ -44,26 +41,18 @@ export default function CompleteClassButton({
   };
 
   return (
-    <Button
+    <button
+      type="button"
       onClick={handleToggle}
-      className={buttonsClass}
-      type="outlined"
-      icon={
-        <div
-          aria-label={completed ? t("uncompleteClass") : t("completeClass")}
-          className="flex items-start cursor-pointer"
-          // onClick={handleToggle}
-        >
-          <div
-            className={twMerge(
-              "flex-shrink-0 flex h-5 w-5 items-center justify-center rounded border border-border",
-              completed && "bg-primary",
-            )}
-          >
-            {completed && <Check className="text-white" size={16} />}
-          </div>
-        </div>
-      }
-    />
+      aria-label={t("completeClass")}
+      aria-pressed={completed}
+      title={completed ? t("uncompleteClass") : t("completeClass")}
+      className={twMerge(
+        classActionClassName,
+        completed && "border-muted-foreground text-primary hover:border-primary",
+      )}
+    >
+      {completed && <Check size={16} aria-hidden="true" />}
+    </button>
   );
 }

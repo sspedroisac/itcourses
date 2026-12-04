@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">IT Courses</title>
+  <desc id="description">Open-source technology courses. A sample lesson list shows Scrum, Extreme Programming, and Testing levels.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#252525"/>
+    </pattern>
+    <symbol id="lesson" viewBox="0 0 20 20">
+      <path d="M5 2.5h7l3 3v12H5zM12 2.5V6h3M8 9h4m-4 4h4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+  <rect width="1200" height="420" rx="20" fill="#0b0b0b"/>
+  <path d="M80 1h1040v418H80z" fill="url(#grid)" stroke="#292929"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="126" y="204" fill="#fff" font-size="78" font-weight="650" letter-spacing="-5">IT Courses</text>
+    <text x="130" y="254" fill="#bdbdbd" font-size="25">Open-source technology courses</text>
+    <rect x="658" y="92" width="406" height="236" rx="18" fill="#181818" stroke="#3d3d3d"/>
+    <rect x="673" y="107" width="376" height="206" rx="10" fill="#101010" stroke="#363636"/>
+    <text x="698" y="136" fill="#ababab" font-size="14">Lessons</text>
+    <text x="698" y="161" fill="#fff" font-size="20" font-weight="600">Software engineering</text>
+    <path d="M674 177h374v43H674z" fill="#242424"/>
+    <path d="M674 177h2v43h-2z" fill="#fff"/>
+    <path d="M674 220h374m-374 44h374" fill="none" stroke="#363636"/>
+    <g color="#bdbdbd">
+      <use href="#lesson" x="696" y="189" width="20" height="20"/>
+      <use href="#lesson" x="696" y="232" width="20" height="20"/>
+      <use href="#lesson" x="696" y="276" width="20" height="20"/>
+    </g>
+    <g font-size="17">
+      <text x="728" y="205" fill="#fff" font-weight="600">Scrum</text>
+      <text x="728" y="248" fill="#bdbdbd">Extreme Programming (XP)</text>
+      <text x="728" y="292" fill="#bdbdbd">Testing levels</text>
+    </g>
+  </g>
+</svg>

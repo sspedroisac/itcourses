@@ -13,14 +13,14 @@ export default function Button({
   ariaLabel,
 }: ButtonProps) {
   let buttonClass =
-    "cursor-pointer flex items-center justify-center gap-2 flex-row hover:opacity-85 rounded py-2 px-4 font-bold";
-
-  buttonClass += " bg-button text-white";
+    "cursor-pointer flex items-center justify-center gap-2 flex-row transition-colors rounded-md py-2 px-4 font-bold";
 
   if (type === "outlined") {
-    buttonClass += " bg-transparent border border-primary text-primary";
+    buttonClass += " bg-transparent border border-border text-primary hover:bg-surface-muted";
   } else if (type === "text") {
-    buttonClass += " bg-transparent text-primary";
+    buttonClass += " bg-transparent text-primary hover:bg-surface-muted";
+  } else {
+    buttonClass += " bg-button text-on-button hover:bg-button-hover";
   }
 
   return (

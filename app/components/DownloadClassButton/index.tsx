@@ -2,6 +2,7 @@
 
 // === Components ===
 import Button from "../Button";
+import { classActionClassName } from "../ClassButtons/styles";
 import { Download } from "lucide-react";
 
 // === Utils ===
@@ -33,8 +34,6 @@ export default function DownloadClassButton({
   content,
 }: DownloadClassButtonProps) {
   const t = useTranslations("classButtons");
-  const buttonsClass =
-    "items-center justify-center rounded border border-border text-gray.300 text-sm hover:bg-gray.100 hover:text-gray.700";
 
   const handleDownload = () => {
     const doc = new jsPDF();
@@ -70,9 +69,14 @@ export default function DownloadClassButton({
 
   return (
     <Button
-      icon={<Download size={16} />}
+      icon={
+        <Download
+          size={16}
+          aria-hidden="true"
+        />
+      }
       type="text"
-      className={buttonsClass}
+      className={classActionClassName}
       ariaLabel={t("downloadClass")}
       onClick={handleDownload}
     />

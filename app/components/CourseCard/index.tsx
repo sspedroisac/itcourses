@@ -46,12 +46,12 @@ export default function CourseCard({
         params: { slug, class: "index" },
       }}
     >
-      <div className="flex flex-col gap-4 rounded border border-border bg-surface p-4 shadow-2xs">
+      <div className="group/card flex flex-col gap-4 rounded-xl border border-border bg-surface p-5 transition-[background-color,border-color,box-shadow] hover:border-muted-foreground/50 hover:bg-surface-muted hover:shadow-sm focus-within:border-muted-foreground">
         <div className="flex items-center justify-between">
           <div className="flex gap-2">
             <div
               className={twMerge(
-                `w-12 h-12 rounded bg-surface-muted flex items-center justify-center`,
+                `w-12 h-12 shrink-0 rounded bg-surface-muted flex items-center justify-center transition-colors group-hover/card:bg-surface`,
                 iconColor,
                 iconBgColor,
               )}
@@ -59,7 +59,7 @@ export default function CourseCard({
               {icon || <Book />}
             </div>
             <div className="flex flex-col gap-1 justify-center">
-              <p className="font-bold text-olive">{title}</p>
+              <p className="font-bold text-olive underline-offset-4 group-hover/card:underline">{title}</p>
               {totalClassesCount && (
                 <span className="text-muted-foreground">
                   {totalClassesCount} Classes
@@ -68,7 +68,8 @@ export default function CourseCard({
             </div>
           </div>
           <button
-            className={`cursor-pointer text-muted-foreground ${isFavorite ? "text-yellow-500" : ""}`}
+            className={`cursor-pointer rounded-full p-2 transition-[background-color,color,scale] hover:bg-surface hover:text-primary motion-safe:active:scale-90 ${isFavorite ? "text-primary" : "text-muted-foreground"}`}
+            aria-pressed={isFavorite}
             onClick={handleFavoriteClick}
           >
             <Star fill={isFavorite ? "currentColor" : "none"} />

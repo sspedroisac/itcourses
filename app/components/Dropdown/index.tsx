@@ -15,10 +15,10 @@ export default function Dropdown({
   const [isOpen, setIsOpen] = useState(false);
 
   const wrapperClass =
-    "relative rounded border border-border bg-transparent px-2 py-1";
+    "relative rounded-md";
 
   const contentWrapperClass =
-    "absolute top-full left-0 z-10 mt-4 w-fit rounded-md border border-border bg-surface px-2 py-1 text-foreground shadow-lg";
+    "absolute top-full right-0 z-10 mt-2 w-fit rounded-md border border-border bg-surface px-2 py-1 text-foreground shadow-lg";
 
   const toggleDropdown = () => {
     setIsOpen(!isOpen);
@@ -28,7 +28,14 @@ export default function Dropdown({
     <div
       className={className ? twMerge(wrapperClass, className) : wrapperClass}
     >
-      <button onClick={toggleDropdown}>{trigger}</button>
+      <button
+        type="button"
+        aria-expanded={isOpen}
+        className="flex min-h-10 cursor-pointer items-center rounded-md border border-border bg-surface px-2 transition-colors hover:border-muted-foreground hover:bg-surface-muted aria-expanded:bg-surface-muted"
+        onClick={toggleDropdown}
+      >
+        {trigger}
+      </button>
       {isOpen && (
         <div className={twMerge(contentWrapperClass, contentClassName)}>
           {children}

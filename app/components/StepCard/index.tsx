@@ -12,10 +12,10 @@ export default function StepCard({
   stepWrapperClassName,
 }: StepCardProps) {
   return (
-    <div className="flex flex-col gap-4 rounded border border-border bg-surface p-4 shadow-2xs">
+    <div className="flex flex-col gap-4 group/step rounded-xl border border-border bg-surface p-5 transition-colors hover:border-muted-foreground/40">
       <div
         className={twMerge(
-          `w-12 h-12 rounded bg-surface-muted flex items-center justify-center text-primary`,
+          `w-12 h-12 rounded bg-surface-muted flex items-center justify-center text-primary motion-safe:transition-transform motion-safe:group-hover/step:-translate-y-0.5`,
           iconWrapperClassName,
         )}
       >
@@ -26,7 +26,7 @@ export default function StepCard({
           {step && (
             <span
               className={twMerge(
-                `font-bold text-lg bg-button text-white w-6 h-6 flex items-center justify-center rounded-full`,
+                `font-bold text-lg bg-button text-on-button w-6 h-6 flex items-center justify-center rounded-full`,
                 stepWrapperClassName,
               )}
             >
@@ -36,7 +36,7 @@ export default function StepCard({
           <span>{title}</span>
         </div>
       </div>
-      <p className="opacity-70">{description}</p>
+      <p className="text-muted-foreground">{description}</p>
     </div>
   );
 }
