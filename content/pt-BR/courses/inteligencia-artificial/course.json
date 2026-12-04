@@ -1,0 +1,115 @@
+{
+  "title": "Inteligência Artificial",
+  "slug": "inteligencia-artificial",
+  "modules": [
+    {
+      "title": "Fundamentos e resolução de problemas",
+      "classes": [
+        {
+          "title": "O que é Inteligência Artificial",
+          "slug": "o-que-e-inteligencia-artificial"
+        },
+        {
+          "title": "Agentes, Regras e Busca",
+          "slug": "agentes-regras-e-busca"
+        },
+        {
+          "title": "Busca Informada e A*",
+          "slug": "busca-informada-a-estrela"
+        },
+        {
+          "title": "Probabilidade e Decisão",
+          "slug": "probabilidade-e-decisao"
+        }
+      ]
+    },
+    {
+      "title": "Aprendizado de máquina",
+      "classes": [
+        {
+          "title": "Como os Modelos Aprendem com Dados",
+          "slug": "como-os-modelos-aprendem"
+        },
+        {
+          "title": "Preparação de Dados e Validação",
+          "slug": "preparacao-de-dados-e-validacao"
+        },
+        {
+          "title": "Regressão Linear e Otimização",
+          "slug": "regressao-linear-e-otimizacao"
+        },
+        {
+          "title": "Classificação, Limiar e Custos",
+          "slug": "classificacao-limiar-e-custos"
+        },
+        {
+          "title": "Árvores de Decisão e Ensembles",
+          "slug": "arvores-de-decisao-e-ensembles"
+        },
+        {
+          "title": "Como Avaliar um Modelo",
+          "slug": "como-avaliar-um-modelo"
+        },
+        {
+          "title": "Agrupamento de Dados",
+          "slug": "agrupamento-de-dados"
+        }
+      ]
+    },
+    {
+      "title": "Redes neurais e modelos de linguagem",
+      "classes": [
+        {
+          "title": "Redes Neurais e Aprendizado Profundo",
+          "slug": "redes-neurais-e-aprendizado-profundo"
+        },
+        {
+          "title": "Vetores e Embeddings",
+          "slug": "vetores-e-embeddings"
+        },
+        {
+          "title": "Atenção e Transformers",
+          "slug": "atencao-e-transformers"
+        },
+        {
+          "title": "Modelos de Linguagem e Geração de Texto",
+          "slug": "modelos-de-linguagem-e-geracao-de-texto"
+        }
+      ]
+    },
+    {
+      "title": "Sistemas de IA generativa",
+      "classes": [
+        {
+          "title": "Instruções, Contexto e Verificação",
+          "slug": "instrucoes-contexto-e-verificacao"
+        },
+        {
+          "title": "Recuperação de Informação e RAG",
+          "slug": "recuperacao-de-informacao-e-rag"
+        },
+        {
+          "title": "Avaliação de Respostas Generativas",
+          "slug": "avaliacao-de-respostas-generativas"
+        }
+      ]
+    },
+    {
+      "title": "Uso responsável e projeto prático",
+      "classes": [
+        {
+          "title": "Privacidade, Vieses e Supervisão Humana",
+          "slug": "privacidade-vieses-e-supervisao-humana"
+        },
+        {
+          "title": "Monitoramento e Mudança de Dados",
+          "slug": "monitoramento-e-mudanca-de-dados"
+        },
+        {
+          "title": "Projeto Final — Triagem de Chamados",
+          "slug": "projeto-final-triagem-de-chamados"
+        }
+      ]
+    }
+  ]
+}
